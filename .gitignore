@@ -1,2 +1,4 @@
 venv/*
 .venv/*
+mcp-server/.env
+mcp-server-advanced/.env
